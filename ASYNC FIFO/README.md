@@ -28,7 +28,7 @@ The testbench covers the following verification scenarios:
 
 The waveform below shows **concurrent read and write** operations across asynchronous `wr_clk` and `rd_clk` domains, verifying pointer synchronization, toggle flags, and data integrity:
 
-![Concurrent Read/Write Waveform](./waveform.png)
+![Concurrent Read/Write Waveform](./async_fifo.png)
 
 ## How to Simulate
 
