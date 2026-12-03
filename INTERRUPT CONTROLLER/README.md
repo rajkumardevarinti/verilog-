@@ -20,6 +20,12 @@ The testbench (`int_ctrl_tb.v`) supports selecting specific test cases at runtim
 * **`low_per_high_prio`** – Assigns higher priority values to lower-numbered peripherals and checks interrupt servicing order.
 * **`random`** – Assigns randomized priority values across peripherals using a fixed seed (`seed = 101`) to test arbitrary priority combinations.
 
+  ## Simulation Waveform
+
+The waveform below illustrates interrupt request arbitration, priority servicing, and acknowledgement clearing across peripherals:
+
+![Interrupt Controller Waveform](./IC%20snap.png)
+
 ## How to Simulate
 
 1. Open **ModelSim** or **QuestaSim**.
